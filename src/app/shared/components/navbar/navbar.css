@@ -1,0 +1,65 @@
+nav {
+  background-color: #c00;
+  padding: 0.75rem 2rem;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  display: flex;
+  justify-content: space-between; /* divide sinistra e destra */
+  align-items: center;
+}
+
+/* Flex per le liste */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between; /* divide sinistra e destra */
+  align-items: center;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+/* Link */
+nav div ul li a {
+  text-decoration: none;
+  color: rgb(255, 238, 0);
+  font-weight: 500;
+  transition: color 0.3s, border-bottom 0.3s;
+  padding-bottom: 0.25rem;
+}
+
+/* Hover */
+nav ul li a:hover {
+  color: #fff176;
+  border-bottom: 2px solid #fff176;
+}
+
+/* Link attivo */
+nav ul li a.active {
+  color: #fff176;
+  border-bottom: 2px solid #fff176;
+  font-weight: 600;
+}
+
+.nav-left {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-right {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.home-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* spazio tra icone e testo */
+}
+
+.nav-icon {
+  width: 20px;   /* regola la misura come vuoi */
+  height: 20px;
+}

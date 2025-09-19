@@ -1,0 +1,75 @@
+<div class="page-container">
+  <div class="auth-container">
+    @if (isLoginMode){
+      <h2>Login</h2>
+    } @else {
+      <h2>Register</h2>
+    }
+
+    <!-- Form di Login -->
+    @if (isLoginMode){
+      <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+        <div>
+          <label for="username">Username</label>
+          <input id="username" formControlName="username" type="text" />
+        </div>
+
+        <div>
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" formControlName="password" />
+        </div>
+
+        <button type="submit">Login</button>
+      </form>
+    }
+    @else {
+      <!-- Form di Registrazione -->
+      <form  (ngSubmit)="onSubmit()" [formGroup]="registerForm">
+      <div>
+        <label for="username">Username</label>
+        <input id="username" formControlName="username" type="text" />
+      </div>
+
+      <div>
+        <label for="email">Email</label>
+        <input id="email" formControlName="email" type="email" />
+      </div>
+
+      <div>
+        <label for="password">Password</label>
+        <input id="password" formControlName="password" type="password" />
+      </div>
+
+      <div>
+        <label for="confirmPassword">Confirm Password</label>
+        <input id="confirmPassword" formControlName="confirmPassword" type="password" />
+      </div>
+
+      <div>
+        <label for="birthDate">BirthDate</label>
+        <input id="birthDate" formControlName="birthDate" type="date" />
+      </div>
+
+      <div>
+        <label for="communismLevel">Communism Level</label>
+        <input id="communismLevel" formControlName="communismLevel" type="number" min="0" max="5" />
+      </div>
+      @if (registerForm.controls['communismLevel'].value > 0){
+        <div>
+          <label for="communismType">Type of Communism</label>
+          <input id="communismType" formControlName="communismType" type="text" />
+        </div>
+      }
+
+      <button type="submit">Register</button>
+    </form>
+    }
+    <!-- Switch link -->
+    <p>
+      <a href="#" (click)="onSwitchMode($event)">
+        {{ isLoginMode ? "Not registered yet? Sign up" : "Already have an account? Log in" }}
+      </a>
+    </p>
+
+  </div>
+</div>

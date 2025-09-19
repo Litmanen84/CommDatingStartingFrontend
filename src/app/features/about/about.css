@@ -1,0 +1,64 @@
+.about-container {
+  padding: 2rem;
+  /* background: rgba(192, 0, 0, 0.85); rosso con trasparenza */
+  border: 2px solid #ff0;            /* bordo giallo */
+  border-radius: 10px;
+  text-align: center;
+  color: #ff0;                       /* testo giallo */
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: space-evenly;
+  gap: 1rem;
+}
+
+.page-container {
+  min-height: 100vh;        /* almeno tutta l’altezza della finestra */
+  display: flex;             /* per centrare verticalmente contenuti se vuoi */
+  flex-direction: column;
+  justify-content: center;   /* centra il contenuto verticalmente */
+  align-items: center;       /* centra orizzontalmente */
+  box-sizing: border-box;
+  background: #f0f2f5;
+  background-image: url('/QuartoStato.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* 👈 blocca lo sfondo */
+}
+
+.about-title {
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: #ff0;
+  text-shadow: 2px 2px 0 #600; /* effetto manifesto sovietico */
+}
+
+.about-description {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: #fff176; /* giallo più chiaro per leggibilità */
+  
+}
+
+.about-description-2 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  color: #fff176; /* giallo più chiaro per leggibilità */
+}
+
+.about-description-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.description-icon {
+  width: 30px;   /* regola la misura come vuoi */
+  height: 30px;
+}
+

@@ -1,0 +1,13 @@
+<div class="page-container home-container">
+  @if (username){
+    <h1>
+      Welcome back, Comrade {{ username }}!
+    </h1>
+  } @else {
+    <h1>Welcome to CommDating!</h1>
+    <p>To get started, please log in or register.</p>
+    <div class="home-buttons">
+    <a routerLink="/auth" class="btn">Login / Register</a>
+  </div>
+  }  
+</div>
